@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My JSON Grid Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>JSON to Grid Converter</h1>
+        <p>Apna JSON niche paste karein:</p>
+
+        <textarea id="jsonInput" placeholder='{"name": "Rehman", "age": 23, "city": "okara"}'></textarea>
+
+        <div class="buttons">
+            <button onclick="processJSON()" class="btn-primary">Visualize Data</button>
+            <button onclick="clearAll()" class="btn-danger">Clear</button>
+            <button onclick="downloadCSV()" class="btn-success"
+                style="background-color: #28a745; color: white;">Download CSV</button>
+        </div>
+
+        <div id="error-msg" style="color: red; margin-top: 10px;"></div>
+
+        <div id="outputArea">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html
